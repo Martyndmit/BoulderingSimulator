@@ -1,0 +1,4 @@
+repository "BoulderingSimulator 2026-06-02_16-16-42/BoulderingSimulator@7972579492908@cloud"
+  path "/"
+    br "/main"
+    co "/main"
